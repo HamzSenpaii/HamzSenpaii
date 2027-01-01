@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=HamzSenpaii&label=Profile+Views&color=2196f3&style=flat" />
 </p>
 
-<p align="left"><h1>HamzSenpaii Not Famous.</h1></p>
+<p align="center"><h1>HamzSenpaii Not Famous.</h1></p>
 
 <p align="left">
 I am a creative beginner developer currently learning fullstack development and content creation. I have a strong interest in building websites, bots, and various digital projects while continuously improving my programming and technology skills.
